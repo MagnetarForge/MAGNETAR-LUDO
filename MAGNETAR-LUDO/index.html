@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090d16">
+<title>MAGNETAR LUDO — Premium Orb Edition</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Magnetar Ludo home"><span class="brand-mark">✦</span><span>MAGNETAR <b>LUDO</b><small>PREMIUM ORB EDITION</small></span></a>
+    <div class="top-actions"><span class="mode-pill"><i></i> LOCAL PASS &amp; PLAY</span><button class="icon-btn" id="soundBtn" aria-label="Toggle sound">♫</button><button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button></div>
+  </header>
+
+  <main class="game-layout">
+    <section class="play-area">
+      <div class="game-heading"><div><div class="eyebrow">THE CLASSIC, REIMAGINED</div><h1>Let's play <em>Ludo.</em></h1><p>Four colours. One board. Your next move matters.</p></div><div class="round-chip"><span class="live-dot"></span><span id="roundLabel">NEW GAME</span></div></div>
+      <div class="board-frame">
+        <div class="board-bezel"><div class="board" id="board" aria-label="Ludo board"></div></div>
+        <div class="board-caption"><span><i class="legend-dot red"></i> RED</span><span><i class="legend-dot green"></i> GREEN</span><span><i class="legend-dot yellow"></i> YELLOW</span><span><i class="legend-dot blue"></i> BLUE</span></div>
+      </div>
+      <div class="mobile-turn" id="mobileTurn"><span class="turn-avatar red"></span><div><small>NOW PLAYING</small><strong>RED PLAYER</strong></div><span class="turn-tag">YOUR TURN</span></div>
+    </section>
+
+    <aside class="game-sidebar">
+      <section class="side-card players-card"><div class="card-head"><div><span class="eyebrow">THE PLAYERS</span><h2>Who's playing?</h2></div><button class="text-btn" id="newGameBtn">New game ↗</button></div>
+        <div class="player-list" id="playerList"></div>
+      </section>
+      <section class="side-card turn-card"><div class="card-head"><div><span class="eyebrow">CURRENT TURN</span><h2 id="turnName">Red's turn</h2></div><span class="turn-number" id="turnNumber">01</span></div>
+        <div class="dice-stage">
+          <div class="dice-shadow"></div>
+          <button class="dice" id="dice" aria-label="Roll dice"><span class="pip p1"></span><span class="pip p2"></span><span class="pip p3"></span><span class="pip p4"></span><span class="pip p5"></span><span class="pip p6"></span><span class="pip p7"></span><span class="pip p8"></span><span class="pip p9"></span></button>
+        </div>
+        <p class="turn-instruction" id="instruction">Tap the dice to roll. You need a six to leave your yard.</p>
+        <button class="primary-btn" id="rollBtn"><span>ROLL THE DICE</span><b>↗</b></button>
+        <div class="secondary-actions"><button id="passBtn" class="quiet-btn">Pass turn</button><button id="rulesBtn" class="quiet-btn">How to play ?</button></div>
+      </section>
+      <section class="side-card activity-card"><div class="card-head"><div><span class="eyebrow">GAME ACTIVITY</span><h2>Match updates</h2></div><span class="activity-icon">⌁</span></div><div class="activity-feed" id="activity"><div class="feed-item"><span class="feed-dot"></span><p>Welcome to <b>MAGNETAR LUDO</b>. Red plays first.</p></div></div></section>
+      <div class="footer-note">MADE FOR THE LOVE OF THE GAME <span>✦</span></div>
+    </aside>
+  </main>
+</div>
+<div class="modal-backdrop" id="modal" hidden><section class="modal"><button class="modal-close" id="closeModal">×</button><div class="eyebrow">MAGNETAR LUDO</div><h2 id="modalTitle">New game</h2><div id="modalBody"></div><button class="primary-btn" id="modalOk">LET'S PLAY <b>↗</b></button></section></div>
+</body></html>
